@@ -1,0 +1,10 @@
+Place a file named exactly "model.tflite" in this folder (app/src/main/assets/).
+
+Until you do, the app automatically runs in DEMO_MODE, where the camera-threat
+pipeline is driven by simulated detections from the Demo screen instead of a
+real model -- everything else (FLAG_SECURE viewer, overlay, warning, haptics)
+still works and is demoable.
+
+See the root README.md, section "Getting the on-device model", for exact
+steps to export a YOLOv8n COCO model to TFLite (~6MB, runs fine on-device,
+already knows the "cell phone" class -- no custom training needed).
